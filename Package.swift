@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AnyThinkSDK",
-            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkiOS/6.5.94/AnyThinkiOS-6.5.94.zip",
-            checksum: "f3eb0d2efe91c546222e9131604f28faa82b1ca04121a53f2b511ace784fc5c4"
+            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkiOS/6.6.21/AnyThinkiOS-6.6.21.zip",
+            checksum: "2a901963a1fee0d472693637087a71d78f5ca38c02a18bba1d20b5c1557fbf5b"
         )
     ]
 )
